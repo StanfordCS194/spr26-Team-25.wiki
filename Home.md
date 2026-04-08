@@ -1,6 +1,6 @@
 # Chronos
 
-![vVPTJ](https://github.com/user-attachments/assets/2c3bd8ac-e728-4823-92cb-674606894ed9)
+![OQ3J0](https://github.com/user-attachments/assets/1b89835e-a106-4a0f-b403-3ba5e856819f)
 
 ## **Project Synopsis**
 We're building ...
