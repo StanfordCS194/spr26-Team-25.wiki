@@ -1,4 +1,4 @@
-Welcome to the spr26-Team-25 wiki!
+![Team Logo](./ancientgr_logo_26/ancient_gr_sculture.jpg)
 
 ## **Project Synopsis**
 We're building ...
