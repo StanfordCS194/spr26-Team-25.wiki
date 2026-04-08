@@ -1,4 +1,6 @@
-![ancient_gr_sculture](https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778" width="200">
+</p>
 
 ## **Project Synopsis**
 We're building ...
