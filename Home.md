@@ -1,6 +1,6 @@
 # Chronos
 
-![OQ3J0](https://github.com/user-attachments/assets/1b89835e-a106-4a0f-b403-3ba5e856819f)
+<img src="https://github.com/user-attachments/assets/1b89835e-a106-4a0f-b403-3ba5e856819f" alt="Chronos" width="300">
 
 ## **Project Synopsis**
 We're building ...
