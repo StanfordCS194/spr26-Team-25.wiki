@@ -13,30 +13,35 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 ## **Our Team**
 
-<div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+<div style="display: flex; align-items: flex-start; gap: 30px; flex-wrap: wrap;">
 
-  <!-- Dante -->
+  <!-- Dante on the left -->
   <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/d910359d-6b49-46f2-9a3f-8d4309db49e2" alt="Dante Gaviño Koffler" width="150" style="border-radius: 50%;"><br>
     Dante Gaviño Koffler
   </div>
 
-  <!-- Trevor placeholder -->
-  <div style="text-align: center;">
-    <img src="https://via.placeholder.com/150?text=Trevor" alt="Trevor" width="150" style="border-radius: 50%;"><br>
-    Trevor
-  </div>
+  <!-- Other team members stacked vertically -->
+  <div style="display: flex; flex-direction: column; gap: 20px;">
 
-  <!-- Star placeholder -->
-  <div style="text-align: center;">
-    <img src="https://via.placeholder.com/150?text=Star" alt="Star" width="150" style="border-radius: 50%;"><br>
-    Star
-  </div>
+    <!-- Trevor placeholder -->
+    <div style="text-align: center;">
+      <img src="https://via.placeholder.com/150?text=Trevor" alt="Trevor" width="100" style="border-radius: 50%;"><br>
+      Trevor
+    </div>
 
-  <!-- Nadin placeholder -->
-  <div style="text-align: center;">
-    <img src="https://via.placeholder.com/150?text=Nadin" alt="Nadin" width="150" style="border-radius: 50%;"><br>
-    Nadin
+    <!-- Star placeholder -->
+    <div style="text-align: center;">
+      <img src="https://via.placeholder.com/150?text=Star" alt="Star" width="100" style="border-radius: 50%;"><br>
+      Star
+    </div>
+
+    <!-- Nadin placeholder -->
+    <div style="text-align: center;">
+      <img src="https://via.placeholder.com/150?text=Nadin" alt="Nadin" width="100" style="border-radius: 50%;"><br>
+      Nadin
+    </div>
+
   </div>
 
 </div>
