@@ -5,10 +5,13 @@ We're building ...
 
 ## **Our Team**
 
+| Peter | Dante | Nestor | Adam | Neil
+|--------|--------|------|-------|
+|        |        |      |       |
+
 Theme music: 
 
 ## **Team Member Matrix**
 
-[WikiTableTemplate.md](https://github.com/user-attachments/files/26555385/WikiTableTemplate.md)
 
 ## **Team Communication**
