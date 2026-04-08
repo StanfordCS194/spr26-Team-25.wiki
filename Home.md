@@ -38,7 +38,7 @@ Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Th
 * We will schedule weekly working sessions once all group members show up to class together. 
 * Teaching team can contact us at our Stanford emails:
     * dantesk
-    * email2
+    * nestorpf
     * email3
     * email4
     * email5
