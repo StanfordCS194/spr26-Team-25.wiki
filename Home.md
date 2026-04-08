@@ -1,8 +1,12 @@
 # Chronos
 
 <img src="https://github.com/user-attachments/assets/1b89835e-a106-4a0f-b403-3ba5e856819f" alt="Chronos" width="300">
+![dpjgs](https://github.com/user-attachments/assets/5d637f2e-3317-484f-9a4c-c7947df3c64a)
+
 
 ## **Project Synopsis**
+
+
 We're building ...
 
 ## **Our Team**
