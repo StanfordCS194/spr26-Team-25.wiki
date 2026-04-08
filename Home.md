@@ -1,4 +1,4 @@
-![Team Logo](./ancientgr_logo_26/ancient_gr_sculture.jpg)
+![ancient_gr_sculture](https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778)
 
 ## **Project Synopsis**
 We're building ...
