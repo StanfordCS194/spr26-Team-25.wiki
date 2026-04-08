@@ -5,10 +5,6 @@ We're building ...
 
 ## **Our Team**
 
-| Peter | Dante | Nestor | Adam | Neil
-|--------|--------|------|-------|
-|        |        |      |       |
-
 Theme music: 
 
 ## **Team Member Matrix**
