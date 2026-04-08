@@ -13,7 +13,7 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 ## **Our Team**
 
-Theme music: 
+Theme music: Psalm 135 Byzantine Chant
 
 ## **Team Member Matrix**
 
