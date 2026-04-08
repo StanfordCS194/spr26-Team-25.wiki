@@ -28,7 +28,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Peter | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
 Nestor | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication
 Dante | Came up with the idea, AI, Machine Learning, Python, native speaker of Spanish and English, and learning Greek | Passionate about learning Greek and helping others learn languages | Creating active dialogue with user, finding how to affordably make the realistic visualizations | CS111 
-Adam| Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
+Adam | cryptography, network security, python, c++, some linguistics | attention to detail, interested in language learning/revitalization | coding, team prototyping | algorithms
 Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Thinker | Management | Ideas require peer approval, short term memory
 
 
@@ -40,5 +40,5 @@ Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Th
     * dantesk
     * nestorpf
     * email3
-    * email4
+    * a1372321
     * email5
