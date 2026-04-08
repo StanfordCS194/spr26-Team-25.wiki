@@ -1,12 +1,6 @@
 # Chronos
 
-<img src="https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778" width="200" alt="Team Logo">
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778" width="200" alt="Chronos Logo">
-  <br>
-  <strong>Chronos</strong>
-</p>
+![vVPTJ](https://github.com/user-attachments/assets/2c3bd8ac-e728-4823-92cb-674606894ed9)
 
 ## **Project Synopsis**
 We're building ...
