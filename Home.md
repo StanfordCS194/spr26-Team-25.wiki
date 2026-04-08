@@ -19,52 +19,9 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 ## Our Team
 
-<div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
-
-  <!-- Dante -->
-  <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/47d65bf6-e743-49cc-b15c-9abc00febcd6" alt="Dante Gaviño Koffler" width="150">
-    <br>
-    <strong>Dante Gaviño Koffler</strong>
-  </div>
-
-  <!-- Peter placeholder -->
-  <div style="text-align: center;">
-    <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center; border-radius:8px;">
-      <span>Photo</span>
-    </div>
-    <br>
-    <strong>Peter</strong>
-  </div>
-
-  <!-- Nestor placeholder -->
-  <div style="text-align: center;">
-    <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center; border-radius:8px;">
-      <span>Photo</span>
-    </div>
-    <br>
-    <strong>Nestor</strong>
-  </div>
-
-  <!-- Adam placeholder -->
-  <div style="text-align: center;">
-    <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center; border-radius:8px;">
-      <span>Photo</span>
-    </div>
-    <br>
-    <strong>Adam</strong>
-  </div>
-
-  <!-- Neil placeholder -->
-  <div style="text-align: center;">
-    <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center; border-radius:8px;">
-      <span>Photo</span>
-    </div>
-    <br>
-    <strong>Neil</strong>
-  </div>
-
-</div>
+| Dante Gaviño Koffler | Peter | Nestor | Adam | Neil |
+|---------------------|-------|--------|------|------|
+| ![Dante](https://github.com/user-attachments/assets/47d65bf6-e743-49cc-b15c-9abc00febcd6) | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> |
 
 Theme music: Psalm 135 Byzantine Chant
 
