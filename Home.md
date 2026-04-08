@@ -32,3 +32,12 @@ Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Th
 
 
 ## **Team Communication**
+
+* Our team will communicate over Slack; we use the #team25-internal channel ourselves and the #team25 channel to interface with our TA
+* We have 
+* Teaching team can contact us at our Stanford emails:
+* * dantesk
+* * 
+* *
+* *
+* *
