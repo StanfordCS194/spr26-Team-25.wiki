@@ -8,8 +8,7 @@
 
 ## **Project Synopsis**
 
-
-We're building an app to ...
+We're building an app to teach the world Ancient Greek through an interactive experience of traveling back in time to talk with ancient figures from all periods of world history. Unlike Duolingo, this app will democratize real-time personalized language learning for all peoples across the globe. 
 
 ## **Our Team**
 
