@@ -17,7 +17,9 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 ## Our Team
 
-<p style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+## Our Team
+
+<div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
 
   <!-- Dante -->
   <div style="text-align: center;">
@@ -62,7 +64,7 @@ We're building an app to teach the world Ancient Greek through an interactive ex
     <strong>Neil</strong>
   </div>
 
-</p>
+</div>
 
 Theme music: Psalm 135 Byzantine Chant
 
