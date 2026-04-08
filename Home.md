@@ -37,3 +37,7 @@ Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Th
 * We have 
 * Teaching team can contact us at our Stanford emails:
     * dantesk
+    * email2
+    * email3
+    * email4
+    * email5
