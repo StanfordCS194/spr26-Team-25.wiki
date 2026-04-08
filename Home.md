@@ -1,3 +1,5 @@
+### Chronos
+
 <img src="https://github.com/user-attachments/assets/7533aebf-6ef5-40f0-8e6a-c524ad01b778" width="200" alt="Team Logo">
 
 ## **Project Synopsis**
