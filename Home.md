@@ -22,7 +22,7 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 Theme music: Psalm 135 Byzantine Chant
 
-## **Team Member Matrix (Filled in with made-up values for members besides Dante)**
+## **Team Member Matrix (Filled in with made-up values for members besides Dante, Adam, and Nestor)**
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
