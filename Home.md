@@ -26,7 +26,7 @@ Theme music: Psalm 135 Byzantine Chant
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
-Peter | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
+Ein | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
 Nestor | Backend development, API design, data handling | Disciplined, communicative | Systems design, frontend development | Indecision
 Dante | Came up with the idea, AI, Machine Learning, Python, native speaker of Spanish and English, and learning Greek | Passionate about learning Greek and helping others learn languages | Creating active dialogue with user, finding how to affordably make the realistic visualizations | CS111 
 Adam | cryptography, network security, python, c++, some linguistics | attention to detail, interested in language learning/revitalization | coding, team prototyping | algorithms
