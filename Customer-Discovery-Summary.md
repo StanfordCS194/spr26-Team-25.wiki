@@ -17,8 +17,7 @@ I (Dante) have become more knowledgeable about this target audience because I am
 
 # 3. How many members of the target audience did you interact with in real time?
 
-I sent the MVP of our application, Chronos, to around five Eastern Orthodox Christian friends of mine who do not go to Stanford. Three of my friends replied and said that it sounded like a great idea that they would be interested in. Two of them actually tested out the prototype, which was basically an API-key AI chatbot that would store the vocabulary words that they learned in each session in a vocabulary bar. Only two of these friends replied, and the third user whose identity I did not figure out was perhaps invited by a teammate besides myself (Dante).
-I also told my teammates to try to send the MVP prototype to some people who have an interest in learning Ancient Greek.  
+I sent the MVP of our application, Chronos, to around five Eastern Orthodox Christian friends of mine who do not go to Stanford. Three of my friends replied and said that it sounded like a great idea that they would be interested in. Two of them actually tested out the prototype, which was basically an API-key AI chatbot that would store the vocabulary words that they learned in each session in a vocabulary bar. The third user (whose identity I did not figure out) was perhaps invited by a teammate besides myself (Dante), as I also told my teammates to try to send the MVP prototype to some people who have an interest in learning Ancient Greek.  
 # #
 
 # 4. What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes?  What type of data were you able to collect in addition to subjective observations?
