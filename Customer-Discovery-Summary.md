@@ -24,7 +24,7 @@ I sent the MVP of our application, Chronos, to around five Eastern Orthodox Chri
 
 This is our MVP of Chronos as of April 24, 2026, which was shared with the users. 
 
-<img src="https://github.com/user-attachments/assets/1cf4fd17-1e4b-473e-ac99-a34133928ecc" width="75%" />
+<img src="https://github.com/user-attachments/assets/1cf4fd17-1e4b-473e-ac99-a34133928ecc" width="90%" />
 
 # #
 
