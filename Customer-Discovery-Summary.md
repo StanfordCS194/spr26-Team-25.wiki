@@ -42,20 +42,21 @@ User 3 (ID: 473470e7) connected to Chronos on April 24, saying “Hey chronos”
 
 This consists of three multiple-choice survey questions prompted to the user after they create an account with their email. The top row is from User 3, the second row to the top is from Unknown User 2, and the third and fourth rows to the top are from User 1. The bottom row is from me (Dante) when I was testing the functionality of the onboarding process, so do not pay attention to this.
 
-<img width="1213" height="262" alt="Screenshot 2026-04-24 at 1 05 54 PM" src="https://github.com/user-attachments/assets/8d43f2a1-4f69-4cff-b682-f9cf4ba0cce8" />
+<img src="https://github.com/user-attachments/assets/8d43f2a1-4f69-4cff-b682-f9cf4ba0cce8" style="width:100%; height:auto;" />
 
 My conclusion from this onboarding data is that motivations for learning Ancient Greek vary widely, even among groups such as Orthodox Christians. 
 
 ## 2. Tabular display of the data from User 1's (ID: 8b38aef3) conversation with the AI Greek tutor. 
 
-<img width="1360" height="695" alt="Screenshot 2026-04-24 at 1 09 17 PM" src="https://github.com/user-attachments/assets/d3048d4e-6e21-4099-a6f3-4fa33a3278a2" />
+<img src="https://github.com/user-attachments/assets/d3048d4e-6e21-4099-a6f3-4fa33a3278a2" style="width:100%; height:auto;" />
 
 ## 3. Tabular display of the data from User 3's (ID: 473470e7) conversation with the AI Greek tutor. 
-<img width="1355" height="199" alt="Screenshot 2026-04-24 at 1 10 39 PM" src="https://github.com/user-attachments/assets/93788525-8ef7-4736-ba66-af6d580699c0" />
+
+<img src="https://github.com/user-attachments/assets/93788525-8ef7-4736-ba66-af6d580699c0" style="width:100%; height:auto;" />
 
 ## 4. Tabular display of the data from Unknown User 2's (ID: 9a55b5fc) conversation with the AI Greek tutor. 
 
-<img width="1371" height="163" alt="Screenshot 2026-04-24 at 1 16 37 PM" src="https://github.com/user-attachments/assets/67da4ece-b821-407c-a7d8-e338191da8c3" />
+<img src="https://github.com/user-attachments/assets/67da4ece-b821-407c-a7d8-e338191da8c3" style="width:100%; height:auto;" />
 
 ## 5. Tabular display of the data from User 1's (ID: 8b38aef3) vocabulary used in her conversation with Chronos. 
 
@@ -64,7 +65,6 @@ My conclusion from this onboarding data is that motivations for learning Ancient
 ## 6. Tabular display of the data from Unknown User 2's (ID: 9a55b5fc) vocabulary used in their conversation with Chronos. 
 
 <img src="https://github.com/user-attachments/assets/c98f9f28-0f23-4430-8e7a-d3025f563b1f" style="width:100%; height:auto;" />
-
 
 # # 
 
