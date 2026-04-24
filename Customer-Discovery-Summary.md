@@ -64,7 +64,7 @@ My conclusion from this onboarding data is that motivations for learning Ancient
 
 <img src="https://github.com/user-attachments/assets/afc71444-0735-46c2-9ab5-772f7dd1f17d" style="width:100%; height:auto;" />
 
-## 6. Tabular display of the data from Unknown User 2's (ID: 9a55b5fc) vocabulary used in their conversation with Chronos. 
+## 6. Tabular display of the data from User 2's (ID: 9a55b5fc) vocabulary used in their conversation with Chronos. 
 
 <img src="https://github.com/user-attachments/assets/c98f9f28-0f23-4430-8e7a-d3025f563b1f" style="width:100%; height:auto;" />
 
