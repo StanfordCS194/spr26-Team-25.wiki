@@ -24,7 +24,7 @@ I sent the MVP of our application, Chronos, to around five Eastern Orthodox Chri
 
 This is our MVP of Chronos as of April 24, 2026, which was shared with the users. 
 
-<img src="https://github.com/user-attachments/assets/1cf4fd17-1e4b-473e-ac99-a34133928ecc" width="50%" />
+<img src="https://github.com/user-attachments/assets/1cf4fd17-1e4b-473e-ac99-a34133928ecc" width="75%" />
 
 # #
 
@@ -35,7 +35,6 @@ User 1 (ID: 8b38aef3) was my most engaged user. She had two conversations with t
 Unknown user 2 (ID: 9a55b5fc) used the app on April 24 with a short session of two messages, saying that they are a complete beginner, they have general curiosity for Greek history, and they can dedicate 30-60 minutes per session. Three vocabulary words were stored in the vocabulary bar of the application in this user’s session: Φιλοσοφία (philosophy), Ἑλλάς (Greece), Ἀθῆναι (Athens). I am not sure if this was one of my (Dante’s) friends or a friend of another team member. 
 
 User 3 (ID: 473470e7) connected to Chronos on April 24, saying “Hey chronos” and then “I am orthodox”. The tutor answered well, recognizing his Orthodox background and explaining that it would teach the language without getting too involved in the theology. User 3 did not continue further after this, with no vocabulary words stored. This user is a young adult male convert to Orthodox Christianity who attends a Greek Orthodox Church in the U.S. He designated himself as a complete beginner who wants to read the New Testament and will dedicate 15-30 minutes a day. Like User 1, he falls into the category of Christians who want to learn the language that has been used in the Orthodox Christian Divine Liturgy for 2,000 years, and is the original language of the New Testament and the ancient Septuagint Translation of the Old Testament. 
-
 
 # A tabular display of the data you collected
 
@@ -73,7 +72,3 @@ My conclusion from this onboarding data is that motivations for learning Ancient
 
 Updated MVP section
 # #
-
-
-
-
