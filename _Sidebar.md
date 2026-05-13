@@ -1,4 +1,5 @@
 - [Home](https://github.com/StanfordCS194/spr26-Team-25/wiki)  
+- [DEMO DAY USER TEST PLAN](https://github.com/StanfordCS194/spr26-Team-25/wiki/Test-plan)
 - [Customer Discovery Summary](https://github.com/StanfordCS194/spr26-Team-25/wiki/Customer-Discovery-Summary)
 - [Measure for Success](https://github.com/StanfordCS194/spr26-Team-25/wiki/Measure-for-Success)
 - [Preprocessing Endangered Languages](https://github.com/StanfordCS194/spr26-Team-25/wiki/Preprocessing-Endangered-Languages)
