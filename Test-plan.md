@@ -30,9 +30,11 @@ Work through these one at a time. Try to figure things out on your own — that'
 
 From the home screen, select **🗣️ Free Conversation**.
 
-Start a session with **Ειρήνη** and speak to her out loud. Ask her anything about Ancient Greek, modern Greek, philosophy, history, or a Greek word or phrase.
+Start a session with **Ειρήνη** and speak to her out loud. Ask her anything about Ancient Greek, modern Greek, philosophy, history, or a Greek word or phrase. 
 
 Have a short back-and-forth conversation.
+
+**Ειρήνη** answers only 1 sentence (or maybe 2 if there is a greeting). So you have to say something after each of her short replies to keep the conversation going. 
 
 ---
 
