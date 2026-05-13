@@ -62,3 +62,5 @@ After exploring, please share your thoughts on the following:
 - Did the different learning modes feel distinct from each other?
 - Would you use this to learn a language? Why or why not?
 - What is one thing you would change?
+
+Please leave feedback in this Google Doc: [Feedback Document](https://docs.google.com/document/d/1nsDILp-dxXSruJym72OqM49mYLoHBEcGJXPgGUeoaDI/edit?usp=sharing)
