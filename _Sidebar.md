@@ -7,4 +7,4 @@
 - [Dante Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/Dante's-Fictitious-Wiki-Page:-Hello-World)  
 - [Nestor Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/Nestor's-Fictitious-Wiki-page)  
 - [Adam Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/TEST-%E2%80%90-Adam's-Wiki-Page)
-
+- [Χρόνος Promo Video](https://github.com/StanfordCS194/spr26-Team-25/wiki/%CE%A7%CF%81%CF%8C%CE%BD%CE%BF%CF%82-Promo-Video)
