@@ -1,4 +1,5 @@
 - [Home](https://github.com/StanfordCS194/spr26-Team-25/wiki)  
+- [Χρόνος Promo Video](https://github.com/StanfordCS194/spr26-Team-25/wiki/%CE%A7%CF%81%CF%8C%CE%BD%CE%BF%CF%82-Promo-Video)
 - [DEMO DAY USER TEST PLAN](https://github.com/StanfordCS194/spr26-Team-25/wiki/Test-plan)
 - [Demo Day 2 Writeup Reflection](https://github.com/StanfordCS194/spr26-Team-25/wiki/Demo-Day-2-Writeup-Reflection)
 - [Customer Discovery Summary](https://github.com/StanfordCS194/spr26-Team-25/wiki/Customer-Discovery-Summary)
@@ -7,4 +8,3 @@
 - [Dante Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/Dante's-Fictitious-Wiki-Page:-Hello-World)  
 - [Nestor Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/Nestor's-Fictitious-Wiki-page)  
 - [Adam Fictitious Wiki](https://github.com/StanfordCS194/spr26-Team-25/wiki/TEST-%E2%80%90-Adam's-Wiki-Page)
-- [Χρόνος Promo Video](https://github.com/StanfordCS194/spr26-Team-25/wiki/%CE%A7%CF%81%CF%8C%CE%BD%CE%BF%CF%82-Promo-Video)
