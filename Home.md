@@ -47,3 +47,8 @@ Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Th
 ## **PRD**
 
 [Linked here (view with Stanford email)](https://docs.google.com/document/d/1Y04F4c-h7e4pqLdvdaL0m4DO4NHyDxRAper2d9bAhHQ/edit?usp=sharing)
+
+## **Promo Video**
+
+[Linked here](https://youtu.be/KYANOgd0sRU?si=Xs2JYjhWNB5fDY49)
+
