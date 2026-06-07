@@ -17,7 +17,7 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 
 | <img src="https://github.com/user-attachments/assets/47d65bf6-e743-49cc-b15c-9abc00febcd6" width="150"> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <img width="150" height="150" alt="Screenshot 2026-04-08 at 7 38 49 PM" src="https://github.com/user-attachments/assets/9f812184-2e7a-4e68-beb3-2421ac1aed65" /> | <img src = "https://github.com/user-attachments/assets/4fb55f22-47a7-4f57-a668-eb8469a79756" width = "150"> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> |
 |---|---|---|---|---|
-| Dante Gaviño Koffler | Peter | Nestor Perez Fernandez | Adam Ross Nalley | Neil |
+| Dante Gaviño Koffler | Andrew Ye | Nestor Perez Fernandez | Adam Ross Nalley | Neil Parasher|
 
 
 Theme music: Psalm 135 Byzantine Chant
