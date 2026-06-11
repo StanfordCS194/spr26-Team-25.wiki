@@ -1,5 +1,25 @@
 Throughout the quarter, I had interviewed a few alumni on what they thought about from an ethical standpoint using generative AI for the preprocessing of indigenous languages for a language learning app. These are the things that we talked about:
 
+## Interviewee 1
+
+### Background
+* Bachelors degree in History from Stanford
+* Was the former Stanford NACC director
+* Current PhD in History at University of Georgia focusing on Cherokee language
+* Enrolled member of Eastern Band of Cherokee Indians
+
+### Summarized Details
+
+* **AI can support vocabulary‑level learning,** especially when communities design or guide the tools themselves, and when they build on language materials that are already publicly available.
+
+* **Communities must lead decisions about what knowledge is appropriate to share,** since data sovereignty, cultural boundaries, and speaker consent are central to protecting Indigenous languages.
+
+* **Many tribes already engage with technology on their own terms.** from public word lists to community‑built dictionaries — showing that some are willing to use digital tools while still controlling what is shared.
+
+* **There are deep cultural and philosophical limits to AI**, which cannot embody worldview, layered meaning, or holistic being; it cannot replace the cultural grounding that gives a language its identity.
+
+* **The future raises difficult questions about necessity and agency.** whether communities can refuse digital tools, how to use existing accessible data responsibly, and how to ensure AI does not override cultural logic even as language revitalization needs grow. Are we in a position where we cannot turn down these digital tools?
+
 ## Interviewee 2
 
 ### Background
