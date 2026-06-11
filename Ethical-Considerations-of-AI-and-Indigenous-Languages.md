@@ -1,0 +1,1 @@
+Throughout the quarter, I had interviewed a few alumni on what they thought about from an ethical standpoint using generative AI for the preprocessing of indigenous languages for a language learning app. These are the things that we talked about:
