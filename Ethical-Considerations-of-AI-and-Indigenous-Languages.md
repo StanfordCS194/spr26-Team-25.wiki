@@ -1,5 +1,26 @@
 Throughout the quarter, I had interviewed a few alumni on what they thought about from an ethical standpoint using generative AI for the preprocessing of indigenous languages for a language learning app. These are the things that we talked about:
 
+## Interviewee 2
+
+### Background
+* Bachelors degree in Mechanical Engineering from Stanford
+* Was a Cherokee language instructor at Stanford
+* Currently does research with tribal elders in the Cherokee language
+* Has heritage with the Cherokee Nation of Oklahoma
+
+### Summarized Details
+
+* **AI introduces disorder by deanimating a language that is inherently relational and world‑rooted.** polysynthetic languages like Cherokee encode living relationships in every word, and generative AI (especially when filtered through English) strips away that vitality and identity.
+
+* **Language learning requires physical, cultural relationship, not disembodied generation.** Cherokee cannot be authentically produced without embodied connection to speakers, land, and cultural order; AI’s diffusion into an unordered state clashes with this grounding.
+
+* **AI use can negatively affect people and communities.** from mental‑health impacts of AI agents to broader concerns about how surrounding technological systems shape human behavior and disrupt cultural order.
+
+* **The language preserves agency and generational rationale.** meaning that any technological tool must respect the cultural logic that has protected the language; data collection must remain humane, relational, and never require giving up Indigenous ways of thinking.
+
+* **AI can still support targeted practice when built carefully by the community.**
+
+
 ## Interviewee 3
 
 ### Background
