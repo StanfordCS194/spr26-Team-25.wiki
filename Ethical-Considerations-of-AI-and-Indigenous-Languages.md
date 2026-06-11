@@ -1,1 +1,38 @@
 Throughout the quarter, I had interviewed a few alumni on what they thought about from an ethical standpoint using generative AI for the preprocessing of indigenous languages for a language learning app. These are the things that we talked about:
+
+## Interviewee 3
+
+### Background
+PhD in Education from Stanford
+Enrolled Member of the Hoopa Reservation
+Is involved with tribal culture
+
+### Summarized Details
+* **Language learning requires contextual immersion rather than English‑based framing.** turning off the “English brain,” respecting unique tense systems, dialectal variation, and the deep cultural purposes embedded in names, stories, and oral traditions.
+
+* **Communities must shift from technological adolescence to technological maturity.** moving past fear, contention, and fragmentary understandings of AI; developing a grounded, informed relationship with technology so that it becomes a tool rather than a threat.
+
+* **Language revitalization carries social and emotional weight.** too few speakers, experiences of loneliness, and questions of responsibility; AI can act as a proxy for practice and comprehension, but it cannot replace communal bonds or cultural presence.
+
+* **Wisdom develops slowly and is fragile early on.** shaped by elders, stories, and intertribal variation; it must guide how new tools are introduced so that communities approach AI with maturity rather than naïve enthusiasm or reactionary resistance.
+
+* **AI’s role must be intentional, culturally anchored, and structurally supported.** used for detection, grammar practice, and comprehension only when grounded in a stable codex; recognizing that AI is acommunal and must be shaped carefully to avoid technomonstrification while still supporting language permanence.
+
+## Interviewee 4
+
+### Background
+Bachelor's in Film Studies from Stanford
+Enrolled member of the Eastern Band of Cherokee Indians
+Is a language teaching assistant for the Cherokee language
+Does research with local tribal elders for language revitalization
+
+### Summarized Details
+* **Cultural and environmental concerns drive hesitation toward AI.** including water usage, ecological harm from data centers, and fears of repeating historical patterns of extraction, desecration, and misuse of cultural knowledge.
+
+* **Some first‑language speakers worry about AI learning culturally sensitive domains.** especially traditional medicine, sacred knowledge, and the risk of voices or data persisting after death in ways that violate cultural norms.
+
+* **AI can be useful for teaching, but only with strong community grounding.** especially for learners living away from the community; however, relying on AI alone can be seen as a shortcut that bypasses real relational learning with speakers.
+
+* **AI use requires informed consent and cultural protection mechanisms.** ensuring speakers understand downstream uses, preventing misuse by fake tribes or outsiders, and establishing boundaries around what is and isn’t appropriate for AI to handle.
+
+* **Communities need curriculum and clear rules for AI engagement.** recognizing inherent conflicts between culture and technology, and acknowledging that AI must be carefully trained, constrained, and culturally guided rather than fed data indiscriminately.
