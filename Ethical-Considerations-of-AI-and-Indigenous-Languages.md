@@ -3,9 +3,9 @@ Throughout the quarter, I had interviewed a few alumni on what they thought abou
 ## Interviewee 3
 
 ### Background
-PhD in Education from Stanford
-Enrolled Member of the Hoopa Reservation
-Is involved with tribal culture
+* PhD in Education from Stanford
+* Enrolled Member of the Hoopa Reservation
+* Is involved with tribal culture
 
 ### Summarized Details
 * **Language learning requires contextual immersion rather than English‑based framing.** turning off the “English brain,” respecting unique tense systems, dialectal variation, and the deep cultural purposes embedded in names, stories, and oral traditions.
@@ -21,10 +21,10 @@ Is involved with tribal culture
 ## Interviewee 4
 
 ### Background
-Bachelor's in Film Studies from Stanford
-Enrolled member of the Eastern Band of Cherokee Indians
-Is a language teaching assistant for the Cherokee language
-Does research with local tribal elders for language revitalization
+* Bachelor's in Film Studies from Stanford
+* Enrolled member of the Eastern Band of Cherokee Indians
+* Is a language teaching assistant for the Cherokee language
+* Does research with local tribal elders for language revitalization
 
 ### Summarized Details
 * **Cultural and environmental concerns drive hesitation toward AI.** including water usage, ecological harm from data centers, and fears of repeating historical patterns of extraction, desecration, and misuse of cultural knowledge.
