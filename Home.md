@@ -15,14 +15,15 @@ We're building an app to teach the world Ancient Greek through an interactive ex
 ## **Our Team**
 
 
-| <img src="https://github.com/user-attachments/assets/47d65bf6-e743-49cc-b15c-9abc00febcd6" width="150"> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <img width="150" height="150" alt="Screenshot 2026-04-08 at 7 38 49 PM" src="https://github.com/user-attachments/assets/9f812184-2e7a-4e68-beb3-2421ac1aed65" /> | <img src = "https://github.com/user-attachments/assets/4fb55f22-47a7-4f57-a668-eb8469a79756" width = "150"> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> |
+| <img src="https://github.com/user-attachments/assets/47d65bf6-e743-49cc-b15c-9abc00febcd6" width="150"> | <div style="width:150px; height:150px; background-color:#ddd; display:flex; align-items:center; justify-content:center;">Photo</div> | <img width="150" height="150" alt="Screenshot 2026-04-08 at 7 38 49 PM" src="https://github.com/user-attachments/assets/9f812184-2e7a-4e68-beb3-2421ac1aed65" /> | <img src = "https://github.com/user-attachments/assets/4fb55f22-47a7-4f57-a668-eb8469a79756" width = "150"> | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/883a2b69-2c45-463d-82be-5928a5611037" />
 |---|---|---|---|---|
 | Dante Gaviño Koffler | Andrew Ye | Nestor Perez Fernandez | Adam Ross Nalley | Neil Parasher|
 
 
+
 Theme music: Psalm 135 Byzantine Chant
 
-## **Team Member Matrix (Filled in with made-up values for members besides Dante, Adam, and Nestor)**
+## **Team Member Matrix (Filled in with made-up values for members besides Dante, Adam, Nestor, and Neil)**
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
@@ -30,7 +31,7 @@ Ein | User testing, CAD, Statistical Data | Very sensitive to work environment |
 Nestor | Backend development, API design, data handling | Disciplined, communicative | Systems design, frontend development | Indecision
 Dante | Came up with the idea, AI, Machine Learning, Python, native speaker of Spanish and English, and learning Greek | Passionate about learning Greek and helping others learn languages | Creating active dialogue with user, finding how to affordably make the realistic visualizations | CS111 
 Adam | cryptography, network security, python, c++, some linguistics | attention to detail, interested in language learning/revitalization | coding, team prototyping | algorithms
-Neil | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Thinker | Management | Ideas require peer approval, short term memory
+Neil | Frontend Development, Data Manipulation, Machine Learning, Python, AI | Mediator, Fun, Divergent Thinker | Management | Poker
 
 
 ## **Team Communication**
