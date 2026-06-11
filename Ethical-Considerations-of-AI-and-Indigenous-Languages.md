@@ -77,3 +77,21 @@ Throughout the quarter, I had interviewed a few alumni on what they thought abou
 * **AI use requires informed consent and cultural protection mechanisms.** ensuring speakers understand downstream uses, preventing misuse by fake tribes or outsiders, and establishing boundaries around what is and isn’t appropriate for AI to handle.
 
 * **Communities need curriculum and clear rules for AI engagement.** recognizing inherent conflicts between culture and technology, and acknowledging that AI must be carefully trained, constrained, and culturally guided rather than fed data indiscriminately.
+
+## Interviewee 5
+
+### Background
+* Bachelors in Science, Technology in Society at Stanford
+* Enrolled member of the Navajo Nation
+* Former employee of a company that specializes in providing equitable access to CS resources to Indigenous communities
+
+### Summarized Details
+* **Initial excitement about AI has shifted toward skepticism,** rooted in the belief that AI systems were never built with Indigenous peoples, cultures, or languages in mind, creating an inherent and persistent tension.
+
+* **Mistrust of tech companies is justified by lived experience**. data scraping without consent, biased training data, fake Native pages, unsettling AI depictions, and ecological harms like data‑center pollution all reinforce the need for vigilance.
+
+* **AI’s goals are misaligned with Indigenous values,** driven by efficiency, productization, and capitalist growth rather than cultural preservation, humanity, or community well‑being.
+
+* **Even promising ideas (like a Navajo LLM) raise sovereignty risks**, because once language data is handed over, ownership and control may be lost; decisions must center on whether and how these tools genuinely help the community.
+
+* **There will never be a single unified stance within Native communities,** since values differ; ethical AI use must be guided by each language’s own principles, cultural logic, and community‑defined boundaries.
